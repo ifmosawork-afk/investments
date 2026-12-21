@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AM Investments | Building East Africa — Oil, Energy, Water &amp; Real Estate</title>
+  <meta name="description" content="AM Investments builds East Africa — oil rigs, energy, water supplies and real estate. A shareholding in the future of Somalia and Kenya. Our 2044 vision for a green, modern and growing East Africa.">
+  <link rel="canonical" href="https://investments.am-internationalgroup.com/">
+  <meta name="theme-color" content="#0e0e10">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AM Investments">
+  <meta property="og:title" content="AM Investments | Building East Africa — Oil, Energy, Water &amp; Real Estate">
+  <meta property="og:description" content="A shareholding in the future of Somalia and Kenya. Oil rigs, energy, water supplies and real estate — with close ties to both governments.">
+  <meta property="og:url" content="https://investments.am-internationalgroup.com/">
+  <meta property="og:image" content="https://investments.am-internationalgroup.com/investments-logo.webp">
+  <meta property="og:image:alt" content="AM Investments logo">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AM Investments | Building East Africa">
+  <meta name="twitter:description" content="Oil, energy, water and real estate. A shareholding in the future of Somalia and Kenya.">
+  <meta name="twitter:image" content="https://investments.am-internationalgroup.com/investments-logo.webp">
+
+  <link rel="icon" type="image/webp" href="/investments-logo.webp">
+  <link rel="apple-touch-icon" href="/investments-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="https://am-internationalgroup.com/style.css">
+
+  <style>
+    /* Opportunity sector cards */
+    .opportunity-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .opportunity-card {
+      padding: 1.8rem 1.5rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .opportunity-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .opportunity-num {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 2rem;
+      line-height: 1;
+      color: transparent;
+      background: var(--silver-metal);
+      -webkit-background-clip: text;
+      background-clip: text;
+      margin-bottom: 0.8rem;
+    }
+    .opportunity-card h3 {
+      font-size: 1.4rem;
+      margin: 0 0 0.6rem;
+      line-height: 1.15;
+    }
+    .opportunity-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Projects grid */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .project-card:hover {
+      border-color: var(--line-strong);
+      transform: translateY(-3px);
+    }
+    .project-media {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #000;
+    }
+    .project-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.9s var(--ease);
+    }
+    .project-card:hover .project-media img { transform: scale(1.05); }
+
+    .project-sector {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      z-index: 2;
+      padding: 0.35rem 0.75rem;
+      font-family: var(--font-body);
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      background: var(--silver-metal);
+      color: #121214;
+      border-radius: 2px;
+    }
+    .project-body {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      padding: 1.6rem 1.5rem 1.7rem;
+    }
+    .project-name {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      margin: 0 0 0.3rem;
+      line-height: 1.15;
+      color: var(--silver-light);
+    }
+    .project-loc {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--silver-dark);
+      margin: 0 0 0.9rem;
+    }
+    .project-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      margin: 0 0 1.4rem;
+    }
+    .project-cta {
+      margin-top: auto;
+      align-self: flex-start;
+      padding: 0.75rem 1.2rem;
+      font-family: var(--font-body);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      background: transparent;
+      color: var(--silver-light);
+      border: 1px solid var(--line-strong);
+      border-radius: 2px;
+      cursor: pointer;
+      transition: border-color 0.3s, background 0.3s;
+    }
+    .project-cta:hover {
+      border-color: var(--silver);
+      background: rgba(200, 204, 210, 0.08);
+    }
+
+    /* Loading / empty / error states */
+    .project-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 4rem 1.5rem;
+      border: 1px dashed var(--line);
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    .project-state strong {
+      display: block;
+      color: var(--silver-light);
+      margin-bottom: 0.5rem;
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 500;
+    }
+    .project-state button {
+      margin-top: 1rem;
+      padding: 0.6rem 1.2rem;
+      font: inherit;
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      background: transparent;
+      color: var(--silver-light);
+      border: 1px solid var(--line-strong);
+      cursor: pointer;
+      border-radius: 2px;
+      transition: border-color 0.3s, background 0.3s;
+    }
+    .project-state button:hover {
+      border-color: var(--silver);
+      background: rgba(200, 204, 210, 0.07);
+    }
+
+    /* Government ties highlight */
+    .ties-block {
+      max-width: 46rem;
+    }
+    .ties-highlight {
+      margin: 2rem 0 0;
+      padding: 1.5rem 1.7rem;
+      border-left: 2px solid var(--burgundy);
+      background: rgba(76, 15, 26, 0.22);
+      font-size: 1.05rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .ties-highlight strong {
+      color: var(--silver-light);
+      font-weight: 500;
+    }
+
+    @media (max-width: 1024px) {
+      .opportunity-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .opportunity-grid { grid-template-columns: 1fr; }
+      .project-grid { grid-template-columns: 1fr; }
+      .project-body { padding: 1.4rem 1.3rem 1.5rem; }
+    }
+  </style>
+
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1599707254554-027aeb4deacd?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        fetchpriority="high">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://am-internationalgroup.com/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "InvestmentFund",
+    "name": "AM Investments",
+    "url": "https://investments.am-internationalgroup.com/",
+    "logo": "https://investments.am-internationalgroup.com/investments-logo.webp",
+    "description": "AM Investments builds East Africa — oil rigs, energy, water supplies and real estate. A shareholding in the future of Somalia and Kenya.",
+    "email": "info@am-internationalgroup.com",
+    "telephone": "+44 7943 146345",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Hawkins Road",
+      "addressLocality": "London",
+      "postalCode": "NW10 9DF",
+      "addressCountry": "GB"
+    },
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "AM International Group",
+      "url": "https://am-internationalgroup.com/"
+    },
+    "areaServed": [
+      { "@type": "Country", "name": "Somalia" },
+      { "@type": "Country", "name": "Kenya" }
+    ],
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Oil & Gas Investments — Somalia" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Energy Investments — Kenya & Somalia" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water Infrastructure — Kenya" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Real Estate Investments — Somalia & Kenya" } }
+    ]
+  }
+  </script>
+</head>
+<body class="has-hero investments-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="AM Investments — home">
+        <img class="brand-mark" src="/investments-logo.webp" width="720" height="851" alt="">
+        <span class="brand-text">
+          <span class="brand-name">AM Investments</span>
+          <span class="brand-sub">Group</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#home" data-section="home">Home</a></li>
+          <li><a class="nav-link" href="#vision" data-section="vision">Vision</a></li>
+          <li><a class="nav-link" href="#opportunity" data-section="opportunity">Opportunity</a></li>
+          <li><a class="nav-link" href="#projects" data-section="projects">Projects</a></li>
+          <li><a class="nav-link" href="#government" data-section="government">Government Ties</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-outline btn-sm" href="#contact" data-section="contact">Invest with Us</a>
+          </li>
+        </ul>
+
+        <div class="nav-panel-footer">
+          <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+          <a href="tel:+447943146345">+44 7943 146345</a>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1599707254554-027aeb4deacd?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+             width="1600" height="900" alt="" fetchpriority="high">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AM Investments &middot; A Division of AM International Group</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">Building East Africa.</span>
+            <span class="line line-accent">Investing in 2044.</span>
+            <span class="line">Starting at Home.</span>
+          </h1>
+          <p class="hero-lead">We are focusing on investments to build East Africa &mdash; starting with the founders' home country, Somalia. Our 2044 vision: green energy, modern cities, and a growing economy &mdash; making Somalia the global hub of the world.</p>
+          <div class="hero-actions">
+            <a class="btn btn-silver" href="#opportunity">The Opportunity</a>
+            <a class="btn btn-outline" href="#contact">Invest with Us</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-frame">
+            <img src="/investments-logo.webp" width="720" height="851" alt="AM Investments logo">
+          </div>
+          <figcaption>Oil &middot; Energy &middot; Water &middot; Real Estate</figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#vision" aria-label="Scroll to Vision">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sector band -->
+    <div class="sector-band" aria-hidden="true">
+      <div class="sector-track">
+        <span>Oil Rigs</span><span>Energy</span><span>Water</span><span>Real Estate</span><span>Somalia</span><span>Kenya</span><span>2044 Vision</span><span>Green Energy</span><span>Modern Cities</span><span>Growing Economy</span>
+        <span>Oil Rigs</span><span>Energy</span><span>Water</span><span>Real Estate</span><span>Somalia</span><span>Kenya</span><span>2044 Vision</span><span>Green Energy</span><span>Modern Cities</span><span>Growing Economy</span>
+      </div>
+    </div>
+
+    <!-- ============ VISION ============ -->
+    <section class="section about" id="vision" aria-labelledby="vision-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1602757115429-b4190ae087be?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="A vision for a modern East Africa">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Our vision</span>
+            <span class="plate-number">2044</span>
+            <span class="plate-label">The global hub</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">01</span> Our Vision</p>
+          <h2 id="vision-title" class="section-title">A sustainable future for the <em>Somali people</em>.</h2>
+          <p class="lead">We are focusing on investments to build East Africa &mdash; starting with the founders' home country, Somalia. Our 2044 vision: green energy, modern cities, and a growing economy that makes Somalia the global hub of the world.</p>
+          <p>Yasin and Abdisamad, the founders of AM International Group, were born in Somalia. This is their home country. And this is their vision for it &mdash; a future where every Somali has access to the basic infrastructure they need, powered by clean energy, housed in modern cities, and supported by an economy that works for everyone.</p>
+          <p>Every investment we make is a step toward that future. Every shareholding, every project, every dollar deployed brings the 2044 vision closer to reality.</p>
+
+          <ul class="pillars" aria-label="Our 2044 vision">
+            <li>Green Energy</li>
+            <li>Modern Cities</li>
+            <li>Growing Economy</li>
+            <li>Global Hub</li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Speak with the investment team</p>
+            <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+            <a href="tel:+447943146345">+44 7943 146345</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE OPPORTUNITY ============ -->
+    <section class="section divisions" id="opportunity" aria-labelledby="opportunity-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">02</span> The Opportunity</p>
+          <h2 id="opportunity-title" class="section-title">Not charity. <em>A shareholding.</em></h2>
+          <p class="section-intro">Investments with AM are not charity &mdash; they are a shareholding. When you invest, you are not donating. You are buying into some of the most critical infrastructure in East Africa.</p>
+        </header>
+
+        <ul class="opportunity-grid" data-reveal>
+
+          <li class="opportunity-card">
+            <span class="opportunity-num">01</span>
+            <h3>Oil Rigs</h3>
+            <p>Shareholding in Somalian oil rig operations &mdash; positioning investors at the front of a national energy story.</p>
+          </li>
+
+          <li class="opportunity-card">
+            <span class="opportunity-num">02</span>
+            <h3>Energy — Kenya &amp; Somalia</h3>
+            <p>The energy sector in Kenya and Somalia &mdash; clean power and grid infrastructure for a growing region.</p>
+          </li>
+
+          <li class="opportunity-card">
+            <span class="opportunity-num">03</span>
+            <h3>Water — Kenya</h3>
+            <p>Water supplies in Kenya &mdash; building the basic infrastructure that millions of citizens rely on.</p>
+          </li>
+
+          <li class="opportunity-card">
+            <span class="opportunity-num">04</span>
+            <h3>Real Estate</h3>
+            <p>Real estate across Somalia and Kenya &mdash; residential, commercial and mixed-use developments.</p>
+          </li>
+
+        </ul>
+
+        <div class="ties-block" style="margin-top: 3rem;" data-reveal>
+          <p>A multi-billion-dollar opportunity. There are millions of citizens across East Africa who are already paying customers &mdash; families and businesses facing daily shortages because the basic infrastructure is simply not there. With investment, that becomes a chance for investors to change lives and make generational wealth for the foreseeable future.</p>
+          <p>This is not a speculative play. This is not a handout. This is a shareholding in the infrastructure that East Africa needs to grow &mdash; and the opportunity for investors who move early to own a piece of it.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section about" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">03</span> Investment Projects</p>
+          <h2 id="projects-title" class="section-title">Where the capital <em>goes</em>.</h2>
+          <p class="section-intro">Seven projects across four sectors &mdash; oil, energy, water and real estate. Click any project to request more information and we will be in touch.</p>
+        </header>
+
+        <ul class="project-grid" id="projects-grid">
+          <li class="project-state">
+            <strong>Loading projects…</strong>
+            <span>Fetching the latest opportunities.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ GOVERNMENT TIES ============ -->
+    <section class="section divisions" id="government" aria-labelledby="government-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">04</span> Government Ties</p>
+          <h2 id="government-title" class="section-title">Direct access. <em>At the highest level.</em></h2>
+          <p class="section-intro">With close ties to the Somali government and the Kenyan government, we are able to make investors sit with heads of state.</p>
+        </header>
+
+        <div class="ties-block" data-reveal>
+          <p>This is not something most investment firms can offer. Our relationships with both governments are built on years of working in the region and a deep commitment to its future &mdash; and they give our investors direct, senior-level access that moves decisions through official channels at the speed of the decision.</p>
+          <div class="ties-highlight">
+            <strong>Close ties to the Somali government and the Kenyan government &mdash; we are able to make investors sit with heads of state.</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div>
+          <h2 id="cta-title">Ready to invest in East Africa's future?</h2>
+          <p>Tell us which project or sector interests you &mdash; we will come back with details, timelines and next steps.</p>
+        </div>
+        <a class="btn btn-silver" href="#contact">Invest with Us</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">05</span> Invest with Us</p>
+          <h2 id="contact-title" class="section-title">Let's Build East Africa.</h2>
+          <p class="lead">Send us your details and the project or sector that interests you &mdash; we will come back with information, timelines and next steps.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+447943146345">+44 7943 146345</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd>Hawkins Road, London UK NW10 9DF</dd>
+            </div>
+            <div>
+              <dt>Project</dt>
+              <dd>Select the project or sector in the form and we will route your enquiry to the right team.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-panel" data-reveal>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7583fe1c-b44f-4757-bfa0-e66166a07b3f">
+            <input type="hidden" name="from_name" value="AM Investments Website">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company Name</label>
+                <input id="f-company" type="text" name="company" placeholder="Company Name" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" name="email" placeholder="Email Address" autocomplete="email" required aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone Number <span class="optional">(we'll call you back)</span></label>
+                <input id="f-phone" type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-project">Project of Interest <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-project" name="project" required aria-describedby="f-project-error">
+                  <option value="">Select Project</option>
+                  <option value="General Investment Enquiry">General Investment Enquiry</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-project-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">Investment Type <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
+                  <option value="">Select Investment Type</option>
+                  <option value="Real Estate">Real Estate</option>
+                  <option value="Energy">Energy</option>
+                  <option value="Oil &amp; Gas">Oil &amp; Gas</option>
+                  <option value="Water">Water</option>
+                  <option value="General Investment Enquiry">General Investment Enquiry</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Investment Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-message" name="message" rows="5" placeholder="Tell us about the project you are interested in and any specific questions you have" required aria-describedby="f-message-error"></textarea>
+              <p class="field-error" id="f-message-error"></p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-silver btn-submit">
+                <span class="btn-label">Submit Enquiry</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">Fields marked <span class="req">*</span> are required.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <h3>Thank you. Your enquiry has been received.</h3>
+            <p>A member of the AM Investments team will be in touch with you shortly.</p>
+            <button type="button" class="btn btn-outline" id="form-reset">Send another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="#home" aria-label="AM Investments — home">
+            <img class="brand-mark" src="/investments-logo.webp" width="720" height="851" alt="">
+            <span class="brand-text">
+              <span class="brand-name">AM Investments</span>
+              <span class="brand-sub">Group</span>
+            </span>
+          </a>
+          <p>AM Investments builds East Africa — oil rigs, energy, water supplies and real estate. A shareholding in the future of Somalia and Kenya. A division of AM International Group.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Investments</h3>
+          <ul>
+            <li><a href="#vision">Our Vision</a></li>
+            <li><a href="#opportunity">The Opportunity</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#government">Government Ties</a></li>
+            <li><a href="#contact">Invest with Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Group Divisions</h3>
+          <ul>
+            <li><a href="https://construction.am-internationalgroup.com">AM Construction</a></li>
+            <li><a href="https://marketing.am-internationalgroup.com">AM Marketing</a></li>
+            <li><a href="https://tourism.am-internationalgroup.com">AM Tourism</a></li>
+            <li><a href="https://properties.am-internationalgroup.com">AM Properties</a></li>
+            <li><a href="https://fmcg.am-internationalgroup.com">AM FMCG &amp; Commodities</a></li>
+            <li><a href="https://manpower.am-internationalgroup.com">AM Manpower</a></li>
+            <li><a href="https://logistics.am-internationalgroup.com">AM Logistics</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li><span>Email</span><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></li>
+            <li><span>Telephone</span><a href="tel:+447943146345">+44 7943 146345</a></li>
+            <li><span>Group</span><a href="https://am-internationalgroup.com">am-internationalgroup.com</a></li>
+            <li><span>Address</span>Hawkins Road, London UK NW10 9DF</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2025</span> AM International Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
+          <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ PROJECTS SCRIPT ============ -->
+  <script>
+  (function () {
+    'use strict';
+
+    var DATA_URL = '/data/projects.json';
+    var grid = document.getElementById('projects-grid');
+    var projectSelect = document.getElementById('f-project');
+    var state = { projects: [] };
+
+    function escapeHtml(s) {
+      return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+        return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c];
+      });
+    }
+
+    function renderCard(project) {
+      var img = project.image || '';
+      var media = img
+        ? '<div class="project-media">' +
+            '<img src="' + escapeHtml(img) + '" alt="' + escapeHtml(project.title || 'Project') + '" loading="lazy" decoding="async" onerror="this.style.display=\'none\'">' +
+            (project.sector ? '<span class="project-sector">' + escapeHtml(project.sector) + '</span>' : '') +
+          '</div>'
+        : '';
+
+      return (
+        '<li class="project-card">' +
+          media +
+          '<div class="project-body">' +
+            '<h3 class="project-name">' + escapeHtml(project.title || 'Untitled Project') + '</h3>' +
+            (project.location ? '<p class="project-loc">' + escapeHtml(project.location) + '</p>' : '') +
+            (project.description ? '<p class="project-desc">' + escapeHtml(project.description) + '</p>' : '') +
+            '<button type="button" class="project-cta" data-project="' + escapeHtml(project.title || '') + '">Request More Info</button>' +
+          '</div>' +
+        '</li>'
+      );
+    }
+
+    function populateSelect(projects) {
+      if (!projectSelect) return;
+      // Remove everything except the placeholder
+      while (projectSelect.options.length > 1) projectSelect.remove(1);
+      projects.forEach(function (p) {
+        var opt = document.createElement('option');
+        opt.value = p.title;
+        opt.textContent = p.title + ' — ' + p.sector;
+        projectSelect.appendChild(opt);
+      });
+      // Re-add the general enquiry option at the end
+      var general = document.createElement('option');
+      general.value = 'General Investment Enquiry';
+      general.textContent = 'General Investment Enquiry';
+      projectSelect.appendChild(general);
+    }
+
+    function scrollToFormAndFocus(projectName) {
+      // Set the project select (add if missing)
+      if (projectSelect) {
+        var found = false;
+        for (var i = 0; i < projectSelect.options.length; i++) {
+          if (projectSelect.options[i].value === projectName) {
+            projectSelect.selectedIndex = i;
+            found = true;
+            break;
+          }
+        }
+        if (!found && projectName) {
+          var opt = document.createElement('option');
+          opt.value = projectName;
+          opt.textContent = projectName;
+          projectSelect.appendChild(opt);
+          projectSelect.value = projectName;
+        }
+      }
+      // Scroll to form
+      var target = document.getElementById('contact');
+      if (target) {
+        var header = document.getElementById('site-header');
+        var offset = header ? header.offsetHeight : 0;
+        var top = target.getBoundingClientRect().top + window.scrollY - offset - 20;
+        window.scrollTo({ top: top, behavior: 'smooth' });
+      }
+      // Focus name after scroll
+      setTimeout(function () {
+        var name = document.getElementById('f-name');
+        if (name) name.focus();
+      }, 600);
+    }
+
+    function bindCtas() {
+      document.querySelectorAll('.project-cta').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          var project = btn.getAttribute('data-project');
+          scrollToFormAndFocus(project);
+        });
+      });
+    }
+
+    function load() {
+      grid.innerHTML =
+        '<li class="project-state">' +
+          '<strong>Loading projects…</strong>' +
+          '<span>Fetching the latest opportunities.</span>' +
+        '</li>';
+
+      fetch(DATA_URL, { cache: 'no-store' })
+        .then(function (res) {
+          if (!res.ok) throw new Error('Failed to fetch projects (' + res.status + ')');
+          return res.json();
+        })
+        .then(function (data) {
+          if (!Array.isArray(data)) throw new Error('Projects data is not an array');
+          state.projects = data;
+
+          if (state.projects.length === 0) {
+            grid.innerHTML =
+              '<li class="project-state">' +
+                '<strong>No projects listed at the moment.</strong>' +
+                '<span>Please check back soon, or <a href="#contact" style="color:var(--silver-light);border-bottom:1px solid var(--line-strong);">contact us</a> to discuss investment opportunities.</span>' +
+              '</li>';
+            return;
+          }
+
+          grid.innerHTML = state.projects.map(renderCard).join('');
+          populateSelect(state.projects);
+          bindCtas();
+        })
+        .catch(function (err) {
+          console.error(err);
+          grid.innerHTML =
+            '<li class="project-state">' +
+              '<strong>Could not load projects.</strong>' +
+              '<span>Please <a href="#contact" style="color:var(--silver-light);border-bottom:1px solid var(--line-strong);">contact us</a> for assistance, or try refreshing the page.</span>' +
+              '<button type="button" id="retry-projects">Retry</button>' +
+            '</li>';
+          var retryBtn = document.getElementById('retry-projects');
+          if (retryBtn) retryBtn.addEventListener('click', load);
+        });
+    }
+
+    load();
+
+    var y = document.getElementById('year');
+    if (y) y.textContent = new Date().getFullYear();
+  })();
+  </script>
+</body>
+</html>
