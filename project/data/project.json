@@ -1,1 +1,58 @@
-yo
+[
+  {
+    "id": "bossaso",
+    "title": "Bosaso Project",
+    "location": "Bosaso, Puntland",
+    "sector": "Real Estate",
+    "image": "/project/images/bossaso-project.webp",
+    "description": "Residential and commercial development in Bosaso — Puntland's main port city and northern Somalia's commercial gateway."
+  },
+  {
+    "id": "eyl",
+    "title": "Eyl Project",
+    "location": "Eyl, Puntland",
+    "sector": "Real Estate",
+    "image": "/project/images/eyl-project.webp",
+    "description": "Coastal development and tourism infrastructure in Eyl — one of Somalia's most beautiful stretches of coastline."
+  },
+  {
+    "id": "garowe",
+    "title": "Garowe Project",
+    "location": "Garowe, Puntland",
+    "sector": "Real Estate",
+    "image": "/project/images/garowe-project.webp",
+    "description": "Urban development in Garowe — Puntland's administrative capital and a growing hub for business and government."
+  },
+  {
+    "id": "oil",
+    "title": "Oil Project",
+    "location": "Somalia",
+    "sector": "Oil & Gas",
+    "image": "/project/images/oil-project.webp",
+    "description": "A shareholding in Somalian oil rig operations — positioning investors at the front of a national energy story."
+  },
+  {
+    "id": "wind",
+    "title": "Wind Turbine Project",
+    "location": "Somalia",
+    "sector": "Energy",
+    "image": "/project/images/wind-turbine-project.webp",
+    "description": "Renewable energy through wind turbine installations across Somalia — clean power for a country ready to grow."
+  },
+  {
+    "id": "kenya-energy",
+    "title": "Kenya Energy Project",
+    "location": "Kenya",
+    "sector": "Energy",
+    "image": "/project/images/kenya-energy.webp",
+    "description": "Investment in Kenya's growing energy sector — a market of millions of paying customers and rising demand."
+  },
+  {
+    "id": "water",
+    "title": "Water Project",
+    "location": "Kenya",
+    "sector": "Water",
+    "image": "/project/images/water-project.webp",
+    "description": "Water supply infrastructure across Kenya — building the basic infrastructure that millions of citizens need."
+  }
+]
